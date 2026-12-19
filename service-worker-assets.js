@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "jsyiu3t3",
+  "version": "ZAiHrEm1",
   "assets": [
     {
       "hash": "sha256-mOTC5Sywmh/wqNcaC2zRdfOOkRdUxJFcFec+1oS55VE=",
@@ -202,11 +202,11 @@ self.assetsManifest = {
       "url": "_framework/System.Text.RegularExpressions.3l71tqk2ei.wasm"
     },
     {
-      "hash": "sha256-/En+FlrSsAQIC9bqTzW29owLodafiFzZI8IkyfZvXSY=",
-      "url": "_framework/WebApp.ckaelyiobk.wasm"
+      "hash": "sha256-L5ti36V29ZcKSU0TEIOX3fe+1V8bZ/L4e2Q0hWXaFtw=",
+      "url": "_framework/WebApp.3z83jyldas.wasm"
     },
     {
-      "hash": "sha256-VoraMBzFWB/+InBxy50XVOa9o+3X3QNTBzP4HjloIHw=",
+      "hash": "sha256-5OQn6JNzxEln8Yl6G9RYF0e+YxCAutE8Z9vN0wtkf80=",
       "url": "_framework/blazor.boot.json"
     },
     {
