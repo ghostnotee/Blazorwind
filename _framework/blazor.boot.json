@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "WebApp",
   "resources": {
-    "hash": "sha256-d8TvlG4aKWGCg5bXO9Mo4zuzTWiFkBwD65pIcZolVNU=",
+    "hash": "sha256-mfqlpKEybu4B3flFeBUTaxr0W8rmx8gsrj0vvUdSqWY=",
     "fingerprinting": {
       "Microsoft.AspNetCore.Components.4bx8zvsie6.wasm": "Microsoft.AspNetCore.Components.wasm",
       "Microsoft.AspNetCore.Components.Web.ibdnm03z6s.wasm": "Microsoft.AspNetCore.Components.Web.wasm",
@@ -35,7 +35,7 @@
       "System.Text.Json.7dxz14mqaa.wasm": "System.Text.Json.wasm",
       "System.Text.RegularExpressions.3l71tqk2ei.wasm": "System.Text.RegularExpressions.wasm",
       "System.Private.CoreLib.zp6is5l7y3.wasm": "System.Private.CoreLib.wasm",
-      "WebApp.7ki88aiac8.wasm": "WebApp.wasm",
+      "WebApp.ckaelyiobk.wasm": "WebApp.wasm",
       "dotnet.js": "dotnet.js",
       "dotnet.native.1t8lwibe0f.js": "dotnet.native.js",
       "dotnet.runtime.33y5wagaqd.js": "dotnet.runtime.js",
@@ -93,7 +93,7 @@
       "System.Text.Encodings.Web.e9gppo3ji1.wasm": "sha256-btir8qAocZPkzo6ra3vOyzUYY54NdMfg/iHmPW3g3wk=",
       "System.Text.Json.7dxz14mqaa.wasm": "sha256-VVvi8hb61FDW9CW06XLpSYnq/QZuTw9zl2EOom1eSIE=",
       "System.Text.RegularExpressions.3l71tqk2ei.wasm": "sha256-p4FMvBQwR31bZPOhCml5usVlPAkXtGHYEpZcG7SO1DI=",
-      "WebApp.7ki88aiac8.wasm": "sha256-9x/n8OoUe6hCOHmTBkcBPPs5w4O3JRCcI25q3Tq7l+Q="
+      "WebApp.ckaelyiobk.wasm": "sha256-/En+FlrSsAQIC9bqTzW29owLodafiFzZI8IkyfZvXSY="
     }
   },
   "cacheBootResources": true,
